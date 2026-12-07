@@ -15,6 +15,4 @@
 | [TestSentinelTexts](../tests/editorial_test.go) | los errores centinela conservan su texto |
 | [TestViewPresenter](../tests/view_test.go) | el presentador de artículos se construye con el título y el buscador |
 | [TestItemsDeclaredOnFields](../tests/view_test.go) | los campos de etiqueta, descripción e insignia están declarados en el modelo |
-| [TestMigrate_UpToDate_OnlyEnsuresTables](../tests/migrate_test.go) | con el esquema al día solo se aseguran las tablas |
-| [TestMigrate_NewField_AddsOnlyThatColumn](../tests/migrate_test.go) | un campo nuevo agrega solo esa columna |
-| [TestMigrate_IntrospectionFails_ReturnsErrorAndStops](../tests/migrate_test.go) | si falla la introspección, la migración devuelve el error y se detiene |
+| [TestMigrate_CreatesTablesInForeignKeyOrder](../tests/migrate_test.go) | Migrate crea las tablas de este repo en orden de clave foránea |
