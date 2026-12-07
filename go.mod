@@ -16,7 +16,7 @@ require (
 )
 
 require (
-	webtyp.com/crud v0.0.24
+	webtyp.com/crud v0.0.26
 	webtyp.com/unixid v0.3.5
 )
 
