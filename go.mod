@@ -3,7 +3,7 @@ module github.com/veltylabs/editorial
 go 1.26.8
 
 require (
-	webtyp.com/ddl v0.0.60
+	webtyp.com/ddl v0.0.62
 	webtyp.com/events v0.1.16
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.10
