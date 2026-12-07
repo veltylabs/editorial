@@ -4,19 +4,19 @@ go 1.26.8
 
 require (
 	webtyp.com/ddl v0.0.62
-	webtyp.com/events v0.1.16
+	webtyp.com/events v0.1.17
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.10
 	webtyp.com/model v0.2.30
 	webtyp.com/orm v0.12.49
-	webtyp.com/router v0.5.16
+	webtyp.com/router v0.5.17
 	webtyp.com/storage v0.2.9
 	webtyp.com/time v0.6.8
-	webtyp.com/view v0.6.107
+	webtyp.com/view v0.6.113
 )
 
 require (
-	webtyp.com/crud v0.0.27
+	webtyp.com/crud v0.0.28
 	webtyp.com/unixid v0.3.5
 )
 

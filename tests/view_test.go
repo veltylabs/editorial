@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/veltylabs/editorial"
-	"webtyp.com/router/mock"
+	"webtyp.com/router/backend/mock"
 )
 
 func TestViewPresenter(t *testing.T) {
