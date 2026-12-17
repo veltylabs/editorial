@@ -10,7 +10,7 @@
 | [TestTransition_NoUpdateOrDelete](../tests/transition_test.go) | actualizar o borrar una transición no existe: `unknown operation` |
 | [TestTenant_ReadOtherTenantIsNotFound](../tests/tenant_test.go) | un artículo del inquilino a leído por el inquilino b es `model.ErrorNotFound` |
 | [TestMount_MatchesDefinition](../tests/tenant_test.go) | lo que monta `MountOperations` coincide con `Definition()` |
-| [TestDemo_Valid](../tests/demo_test.go) | `seed.Demo()` (wasm) es válida, su zona carga y entrega al menos una pantalla |
+| [TestDemo_EveryCaseOpens](../tests/demo_test.go) | Cada caso de la demo abre y muestra sus pantallas en el navegador |
 | [TestHappyPathLifecycle](../tests/editorial_test.go) | el ciclo borrador, revisión, aprobado y publicado recorre el módulo completo |
 | [TestSentinelTexts](../tests/editorial_test.go) | los errores centinela conservan su texto |
 | [TestViewPresenter](../tests/view_test.go) | el presentador de artículos se construye con el título y el buscador |

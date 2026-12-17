@@ -1,5 +1,3 @@
-//go:build wasm
-
 package seed
 
 import (
@@ -27,9 +25,9 @@ func Demo() (view.Demo, error) {
 		return view.Demo{}, err
 	}
 	return view.Demo{
-		Label:    ui.DefaultLabel,
+		Label:    string(ui.DefaultLabel),
 		Timezone: "America/Santiago",
-		ActingAs: "u1",
+		Cases:    []view.DemoCase{{ActingAs: "u1"}},
 		Modules:  []crud.Module{mod},
 		Migrations: []ddl.Step{
 			{Name: editorial.ModelName, Run: editorial.Migrate},

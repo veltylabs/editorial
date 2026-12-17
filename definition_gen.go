@@ -4,7 +4,6 @@ package editorial
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/storage"
 	"webtyp.com/time"
@@ -111,23 +110,6 @@ var Post_ = struct {
 	UpdatedAt: "updated_at",
 }
 
-func ReadOnePost(qb *orm.QB, model *Post) (*Post, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllPost(qb *orm.QB) (PostList, error) {
-	var results PostList
-	err := qb.ReadAll(
-		func() model.Model { return &Post{} },
-		func(m model.Model) { results = append(results, m.(*Post)) },
-	)
-	return results, err
-}
-
 type PostTransition struct {
 	Id string
 	TenantId string
@@ -209,23 +191,6 @@ var PostTransition_ = struct {
 	At: "at",
 }
 
-func ReadOnePostTransition(qb *orm.QB, model *PostTransition) (*PostTransition, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllPostTransition(qb *orm.QB) (PostTransitionList, error) {
-	var results PostTransitionList
-	err := qb.ReadAll(
-		func() model.Model { return &PostTransition{} },
-		func(m model.Model) { results = append(results, m.(*PostTransition)) },
-	)
-	return results, err
-}
-
 func (m *PostTransition) SchemaExt() []model.FieldExt {
 	return []model.FieldExt{
 		{Field: PostTransitionModel.Fields[2], Ref: "Post", RefColumn: "id", OnDelete: ""},
@@ -301,23 +266,6 @@ var Publication_ = struct {
 	Channel: "channel",
 	ExternalRef: "external_ref",
 	PublishedAt: "published_at",
-}
-
-func ReadOnePublication(qb *orm.QB, model *Publication) (*Publication, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllPublication(qb *orm.QB) (PublicationList, error) {
-	var results PublicationList
-	err := qb.ReadAll(
-		func() model.Model { return &Publication{} },
-		func(m model.Model) { results = append(results, m.(*Publication)) },
-	)
-	return results, err
 }
 
 func (m *Publication) SchemaExt() []model.FieldExt {
